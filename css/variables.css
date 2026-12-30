@@ -1,0 +1,47 @@
+/* css/variables.css */
+
+:root {
+  /* Colors */
+  --color-bg: #080d1a;
+  --color-surface: #111a2e;
+  --color-surface-light: #17233b;
+  --color-primary: #2563eb;
+  --color-secondary: #7c3aed;
+  --color-accent: #22d3ee;
+
+  --color-text: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-muted: #64748b;
+  --color-border: #263247;
+
+  --color-success: #22c55e;
+  --color-error: #ef4444;
+
+  /* Typography */
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --container-wide: 1320px;
+  --navbar-height: 76px;
+
+  /* Spacing */
+  --section-space: 96px;
+  --section-space-mobile: 56px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* Effects */
+  --shadow-card: 0 16px 50px rgba(0, 0, 0, 0.25);
+  --glow-primary: 0 0 35px rgba(37, 99, 235, 0.2);
+
+  /* Transitions */
+  --transition-fast: 180ms ease;
+  --transition-normal: 300ms ease;
+}
