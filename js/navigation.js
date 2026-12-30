@@ -1,9 +1,11 @@
-// Mobile navigation controls.
-const siteHeader = document.querySelector(".site-header");
-const navLinks = document.getElementById("navLinks");
-const menuToggle = document.getElementById("menuToggle");
+(() => {
+  // Mobile navigation controls.
+  const siteHeader = document.querySelector(".site-header");
+  const navLinks = document.getElementById("navLinks");
+  const menuToggle = document.getElementById("menuToggle");
 
-if (siteHeader && navLinks && menuToggle) {
+  if (!siteHeader || !navLinks || !menuToggle) return;
+
   const setMenuOpen = (isOpen) => {
     navLinks.classList.toggle("open", isOpen);
     menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -49,4 +51,4 @@ if (siteHeader && navLinks && menuToggle) {
       setMenuOpen(false);
     }
   });
-}
+})();
